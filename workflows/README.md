@@ -14,7 +14,7 @@ tracked in git and visible on GitHub.
 | Pattern | Visibility | Purpose |
 |---------|------------|---------|
 | `example-*/` | **Public** (tracked) | Example workflows shipped with the project |
-| Everything else | **Private** (gitignored) | Internal, customer-specific, or regulated-domain workflows |
+| Everything else | **Private** (gitignored) | Personal workflows, e.g. with private or sensitive data |
 | `*.html` (root level) | **Private** (gitignored) | Internal demo pages |
 
 ---
